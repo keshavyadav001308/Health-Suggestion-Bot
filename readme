@@ -1,0 +1,69 @@
+AI Health Suggestion Bot
+
+An intelligent **AI Decision Engine** built using **LangGraph + Groq LLM** that analyzes user symptoms and provides appropriate suggestions based on severity.
+
+Project Overview
+
+This project demonstrates how to build a **conditional AI workflow** where the system:
+
+* Understands user symptoms
+* Classifies severity (mild / serious / unclear)
+* Routes to different decision paths
+* Generates appropriate responses
+
+---
+
+##  Workflow Architecture
+
+```text
+User Input (Symptoms)
+        ↓
+   Classification Node
+        ↓
+ ┌──────────────┬──────────────┬──────────────┐
+ ↓              ↓              ↓
+Mild         Serious        Unclear
+ ↓              ↓              ↓
+Remedy     Doctor Advice   Follow-up Questions
+        ↓
+   Final Response
+
+## ⚙️ Tech Stack
+
+* Python 🐍
+* LangGraph (Workflow orchestration)
+* LangChain
+* Groq API (LLM - LLaMA 3.1)
+* python-dotenv
+
+
+
+
+ Example Output
+
+* 💊 Suggests home remedies for mild symptoms
+* 🚨 Recommends doctor consultation for serious symptoms
+* ❓ Asks follow-up questions if unclear
+
+ Key Features
+
+* ✅ Conditional routing using LangGraph
+* ✅ Multi-path decision system
+* ✅ LLM-based classification
+* ✅ Real-world AI workflow design
+
+
+##  Disclaimer
+
+> This project is for educational purposes only.
+> It does NOT provide medical advice. Always consult a qualified healthcare professional.
+
+##  Future Improvements
+
+* Add confidence scoring system
+* Multi-turn conversation (chat memory)
+* UI using Streamlit
+* Integration with real health datasets
+* Auto-escalation for critical symptoms
+
+
